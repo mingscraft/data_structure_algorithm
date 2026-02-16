@@ -1,0 +1,4 @@
+[workspace]
+members = ["src/two_pointers/pair_sum"]
+
+resolver = "3"
