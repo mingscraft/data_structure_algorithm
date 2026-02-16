@@ -1,3 +1,4 @@
+# Pair sum
 Given an array of integers sorted in ascending order and a target value, return the indexes of any pair of numbers in the array that sum to the target. The order of the indexes in the result doesn't matter. If no pair is found, return an empty array.
 
 Example 1:
@@ -8,3 +9,11 @@ Explanation: nums[2] + nums[3] = 3 + 4 = 7
 Example 2:
 Input: nums = [1, 1, 1], target = 2
 Output: [0, 1]
+
+# Complexity Analysis for using two pointers
+## Time complexity
+The time complexity is O(n), because the maximum number iteration is n in the worst scenario.
+
+## Space complexity
+We only allocated a constant number of variables, so the space complexity is O(1).
+
